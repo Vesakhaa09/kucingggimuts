@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SMA Poris Indah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <hr>
+  <h1>SMA PORIS INDAH</h1>
+  <p>ALAMAT SEKOLAH</p>
+  <p>Komplek Perumahan Poris Indah BLOK A NO.60-66, Kota Tangerang, <i>Banten</i></p>
+  <p>Akreditasi: A</p>
+  <hr>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">TENTANG KAMI</a></li>
+      <li><a href="fasilitas.html">HALAMAN FASILITAS</a></li>
+    </ul>
+  </nav>
+
+  <!-- Foto sekolah -->
+  <img src="Sekolah Poris(home).JPEG" alt="Gedung SMA Poris Indah" id="schoolImg">
+
+  <!-- Overlay -->
+  <div id="opening" class="overlay">
+    <div class="overlay-content">
+      <h2>Selamat Datang di SMA Poris Indah</h2>
+      <p>Tempat siswa-siswi mengembangkan potensi,</p>
+      <p>meraih prestasi, dan membangun masa depan gemilang.</p>
+      <button onclick="closeOpening()">Masuk Website</button>
+    </div>
+  </div>
+
+  <footer>
+    @copyright: Yayasan Bina Pratama
+    <hr>Kota Tangerang, Banten, Indonesia
+    <br>2025
+  </footer>
+
+  <script>
+    const img = document.getElementById("schoolImg");
+    const opening = document.getElementById("opening");
+
+    img.onclick = function() {
+      opening.style.display = "flex";
+    }
+
+    function closeOpening() {
+      opening.style.display = "none";
+    }
+  </script>
+</body>
+</html>

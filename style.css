@@ -1,0 +1,174 @@
+/* Import font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffb6c1, #ff69b4, #ff1493);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  animation: fadeIn 1.5s ease-in;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Animasi fade */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* NAVIGATION */
+nav ul {
+  list-style: none;
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  background: #ff1493;
+  padding: 10px 20px;
+  border-radius: 30px;
+  transition: all 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+  background: #fff;
+  color: #ff1493;
+  box-shadow: 0 0 15px #ff69b4, 0 0 25px #ff1493;
+  transform: scale(1.1);
+}
+
+/* JUDUL UTAMA */
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3em;
+  margin: 20px 0 10px;
+  text-shadow: 2px 2px 5px rgba(255, 20, 147, 0.6);
+  animation: glow 2s infinite alternate;
+}
+
+h2 {
+  margin: 20px 0 10px;
+  text-shadow: 2px 2px 5px rgba(255, 20, 147, 0.6);
+}
+
+/* Glow animasi */
+@keyframes glow {
+  from { text-shadow: 0 0 10px #ff69b4; }
+  to   { text-shadow: 0 0 20px #ff1493, 0 0 30px #ff69b4; }
+}
+
+/* Paragraf */
+p {
+  margin: 10px auto;
+  max-width: 800px;
+  line-height: 1.6;
+  font-size: 1.1em;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 10px;
+  border-radius: 15px;
+  backdrop-filter: blur(4px);
+  animation: slideIn 1s ease-in-out;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-30px); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+
+/* FOTO SEKOLAH */
+#schoolImg {
+  border-radius: 20px;
+  margin: 25px auto;
+  max-width: 2000px;   /* lebih gede dari sebelumnya (350px) */
+  cursor: pointer;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#schoolImg:hover {
+  transform: scale(1.1) rotate(2deg);
+  box-shadow: 0 0 20px #ff69b4, 0 0 35px #ff1493;
+}
+
+/* OVERLAY */
+.overlay {
+  position: fixed;
+  display: none;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 20, 147, 0.85);
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.overlay-content {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 0 30px #ff1493;
+  animation: zoomIn 0.7s ease;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+/* Tombol */
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(45deg, #ff69b4, #ff1493);
+  box-shadow: 0 0 15px #ff69b4;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #fff;
+  color: #ff1493;
+  box-shadow: 0 0 20px #ff69b4, 0 0 30px #ff1493;
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  text-align: center;
+  font-size: 0.9em;
+  animation: fadeIn 2s ease-in;
+}
+
+footer hr {
+  margin: 10px 0;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
